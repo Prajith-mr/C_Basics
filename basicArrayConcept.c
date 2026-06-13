@@ -2,7 +2,7 @@
 
 void main()
 {
-    int x[3]; 
+    int x[3];  // test1
     int i;
     int sum=0;
     for(i=0;i<=2;i++)
